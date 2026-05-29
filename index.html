@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AforoTech – Medición Digital de Caudal para Riego Superficial</title>
+  <meta name="description" content="AforoTech mide el caudal de riego con precisión ultrasónica. Portátil, robusto e inteligente. Desarrollado para Mendoza y todo Cuyo." />
+  <meta name="keywords" content="medición caudal, aforador digital, riego superficial, Mendoza, Cuyo, sensor ultrasónico" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo" id="logo-link" aria-label="AforoTech inicio">
+        <span class="logo-icon"><i class="fa-solid fa-droplet"></i></span>
+        <span class="logo-text">Aforo<strong>Tech</strong></span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
+        <a href="#caracteristicas" class="nav-link">Características</a>
+        <a href="#especificaciones" class="nav-link">Especificaciones</a>
+        <a href="#como-funciona" class="nav-link">Cómo funciona</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <a href="#contacto" class="btn btn-primary nav-cta" id="nav-cta-btn">
+        <i class="fa-solid fa-envelope"></i> Consultar ahora
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile nav drawer -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+    <a href="#caracteristicas" class="nav-link">Características</a>
+    <a href="#especificaciones" class="nav-link">Especificaciones</a>
+    <a href="#como-funciona" class="nav-link">Cómo funciona</a>
+    <a href="#contacto" class="nav-link">Contacto</a>
+    <a href="https://wa.me/5492614000000" class="btn btn-whatsapp" target="_blank" rel="noopener">
+      <i class="fa-brands fa-whatsapp"></i> WhatsApp
+    </a>
+  </div>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg" style="background-image: url('hero_vineyard.png')"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-inner">
+      <!-- Left copy -->
+      <div class="hero-copy" data-animate="fade-up">
+        <span class="badge"><i class="fa-solid fa-location-dot"></i> Mendoza · Argentina</span>
+        <h1 class="hero-title">
+          Medí el caudal.<br />
+          <span class="accent-green">Controlá tu riego.</span>
+        </h1>
+        <p class="hero-quote">
+          <span class="quote-bar"></span>
+          No se puede mejorar lo que no se puede medir.
+        </p>
+
+        <ul class="hero-pills">
+          <li><span class="pill pill-blue"><i class="fa-solid fa-briefcase"></i> Portátil</span></li>
+          <li><span class="pill pill-green"><i class="fa-solid fa-chart-line"></i> Historial de mediciones</span></li>
+          <li><span class="pill pill-orange"><i class="fa-solid fa-satellite"></i> Datos satelitales</span></li>
+        </ul>
+
+        <div class="hero-btns">
+          <a href="#como-funciona" class="btn btn-primary btn-lg" id="hero-cta-conocer">
+            <i class="fa-solid fa-circle-play"></i> Conocer más
+          </a>
+          <a href="#contacto" class="btn btn-outline btn-lg" id="hero-cta-contactar">
+            <i class="fa-solid fa-paper-plane"></i> Contactar
+          </a>
+        </div>
+      </div>
+
+      <!-- Right product visual -->
+      <div class="hero-product" data-animate="fade-left">
+        <div class="hero-product-card">
+          <div class="live-indicator">
+            <span class="pulse-dot"></span> Medición en tiempo real
+          </div>
+          <div class="flow-display">
+            <span class="flow-value">12.4</span>
+            <span class="flow-unit">L/s</span>
+          </div>
+          <div class="flow-meta">
+            <span><i class="fa-solid fa-bluetooth"></i> Conectado</span>
+            <span><i class="fa-solid fa-battery-three-quarters"></i> 78%</span>
+            <span><i class="fa-solid fa-wifi"></i> Sync</span>
+          </div>
+        </div>
+        <img src="device_app.png" alt="Dispositivo AforoTech con pantalla digital 12.4 L/s y app móvil con historial" class="hero-product-img" loading="eager" />
+      </div>
+    </div>
+
+    <!-- Scroll hint -->
+    <a href="#caracteristicas" class="scroll-hint" aria-label="Desplazarse hacia abajo">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ============================================================
+       STATS STRIP
+  ============================================================ -->
+  <section class="stats-strip">
+    <div class="container stats-inner">
+      <div class="stat-item" data-animate="fade-up">
+        <span class="stat-value" data-target="20">0</span><span class="stat-suffix">h</span>
+        <p>Autonomía continua</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item" data-animate="fade-up" data-delay="100">
+        <span class="stat-value" data-target="99">0</span><span class="stat-suffix">%</span>
+        <p>Precisión ultrasónica</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item" data-animate="fade-up" data-delay="200">
+        <span class="stat-value" data-target="0">0</span><span class="stat-suffix"></span>
+        <p>Datos móviles requeridos</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item" data-animate="fade-up" data-delay="300">
+        <span class="stat-value" data-target="360">0</span><span class="stat-suffix">°</span>
+        <p>Cubierto en Cuyo</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CARACTERÍSTICAS
+  ============================================================ -->
+  <section class="features" id="caracteristicas">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-label"><i class="fa-solid fa-star"></i> Características</span>
+        <h2 class="section-title">Diseñado para el campo real</h2>
+        <p class="section-desc">Tres pilares que hacen de AforoTech la herramienta indispensable para el regador moderno.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card" data-animate="fade-up" id="feat-portatil">
+          <div class="feat-icon feat-icon-blue">
+            <i class="fa-solid fa-briefcase"></i>
+          </div>
+          <h3>Portátil</h3>
+          <p>Llevalo de surco en surco sin esfuerzo. Compacto, liviano y diseñado para resistir el trabajo diario en el campo.</p>
+          <div class="feat-tags">
+            <span class="tag">Compacto</span>
+            <span class="tag">Liviano</span>
+            <span class="tag">IP67</span>
+          </div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card feature-card-featured" data-animate="fade-up" data-delay="150" id="feat-historial">
+          <div class="feat-icon feat-icon-green">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h3>Historial de Mediciones</h3>
+          <p>Registrá cada aforo con fecha, hora y ubicación. Consultá gráficos e historiales directamente desde la app.</p>
+          <div class="feat-tags">
+            <span class="tag">App móvil</span>
+            <span class="tag">Gráficos</span>
+            <span class="tag">Exportable</span>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card" data-animate="fade-up" data-delay="300" id="feat-satelite">
+          <div class="feat-icon feat-icon-orange">
+            <i class="fa-solid fa-satellite-dish"></i>
+          </div>
+          <h3>Integración Satelital</h3>
+          <p>Preparado para conectarse con sistemas de teledetección y datos satelitales para una gestión hídrica avanzada.</p>
+          <div class="feat-tags">
+            <span class="tag">Bluetooth</span>
+            <span class="tag">Expansible</span>
+            <span class="tag">Futuro-proof</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CÓMO FUNCIONA
+  ============================================================ -->
+  <section class="how-it-works" id="como-funciona">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-label"><i class="fa-solid fa-gears"></i> Proceso</span>
+        <h2 class="section-title">Tres pasos, resultados instantáneos</h2>
+      </div>
+
+      <div class="steps-row">
+        <div class="step" data-animate="fade-up" id="step-1">
+          <div class="step-num">01</div>
+          <div class="step-icon"><i class="fa-solid fa-plug"></i></div>
+          <h4>Instalá</h4>
+          <p>Posicioná el sensor en el canal o acequia en segundos, sin herramientas especiales.</p>
+        </div>
+        <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+
+        <div class="step" data-animate="fade-up" data-delay="150" id="step-2">
+          <div class="step-num">02</div>
+          <div class="step-icon"><i class="fa-solid fa-gauge-high"></i></div>
+          <h4>Medí</h4>
+          <p>La pantalla digital muestra el caudal instantáneo en L/s con precisión ultrasónica.</p>
+        </div>
+        <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+
+        <div class="step" data-animate="fade-up" data-delay="300" id="step-3">
+          <div class="step-num">03</div>
+          <div class="step-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h4>Controlá</h4>
+          <p>Sincronizá con la app. Analizá datos, exportá informes y tomá decisiones basadas en datos reales.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ESPECIFICACIONES
+  ============================================================ -->
+  <section class="specs" id="especificaciones">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-label"><i class="fa-solid fa-microchip"></i> Especificaciones</span>
+        <h2 class="section-title">Construido para el riego intensivo</h2>
+        <p class="section-desc">Cada componente elegido para soportar las condiciones más exigentes del campo mendocino.</p>
+      </div>
+
+      <div class="specs-grid">
+        <div class="spec-card" data-animate="fade-up" id="spec-medicion">
+          <div class="spec-icon-wrap">
+            <i class="fa-solid fa-wave-square"></i>
+          </div>
+          <h4>Medición Confiable</h4>
+          <p>Sensor de nivel ultrasónico con curva de descarga precargada. Sin partes móviles, sin mantenimiento.</p>
+          <div class="spec-highlight">Precisión ±1%</div>
+        </div>
+
+        <div class="spec-card" data-animate="fade-up" data-delay="100" id="spec-campo">
+          <div class="spec-icon-wrap">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h4>Diseñado para el Campo</h4>
+          <p>Carcasa en PVC de alta resistencia, estanco, lavable y listo para uso intensivo bajo sol, lluvia y barro.</p>
+          <div class="spec-highlight">IP67 · Lavable</div>
+        </div>
+
+        <div class="spec-card" data-animate="fade-up" data-delay="200" id="spec-autonomia">
+          <div class="spec-icon-wrap">
+            <i class="fa-solid fa-battery-full"></i>
+          </div>
+          <h4>Autonomía</h4>
+          <p>Hasta 20 horas de uso continuo. Recarga rápida por USB-C o power bank de uso común.</p>
+          <div class="spec-highlight">20 h · USB-C</div>
+        </div>
+
+        <div class="spec-card" data-animate="fade-up" data-delay="300" id="spec-conectividad">
+          <div class="spec-icon-wrap">
+            <i class="fa-brands fa-bluetooth-b"></i>
+          </div>
+          <h4>Conectividad</h4>
+          <p>Bluetooth de bajo consumo. Sincroniza con la app sin necesitar datos móviles en el campo.</p>
+          <div class="spec-highlight">BLE · Sin datos</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA SECTION
+  ============================================================ -->
+  <section class="cta-section" id="cta">
+    <div class="cta-bg"></div>
+    <div class="container cta-inner" data-animate="fade-up">
+      <div class="cta-copy">
+        <h2>¿Listo para medir tu caudal con precisión?</h2>
+        <p>Contactanos y te asesoramos sin costo para encontrar la solución ideal para tu campo.</p>
+      </div>
+      <div class="cta-btns">
+        <a href="https://wa.me/5492614000000" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener" id="cta-whatsapp-btn">
+          <i class="fa-brands fa-whatsapp"></i> Contactar por WhatsApp
+        </a>
+        <a href="mailto:info@aforotech.com.ar" class="btn btn-outline-white btn-lg" id="cta-email-btn">
+          <i class="fa-solid fa-envelope"></i> Enviar un correo
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer" id="contacto">
+    <div class="container footer-grid">
+
+      <!-- Brand column -->
+      <div class="footer-brand">
+        <a href="#" class="logo logo-white" aria-label="AforoTech">
+          <span class="logo-icon"><i class="fa-solid fa-droplet"></i></span>
+          <span class="logo-text">Aforo<strong>Tech</strong></span>
+        </a>
+        <p class="footer-tagline">Medición digital de caudal para riego superficial.</p>
+        <p class="footer-region"><i class="fa-solid fa-location-dot"></i> Desarrollado para el riego en Mendoza y todo Cuyo.</p>
+        <p class="footer-slogan">
+          <span class="slogan-simple">Simple.</span>
+          <span class="slogan-robusto">Robusto.</span>
+          <span class="slogan-inteligente">Inteligente.</span>
+        </p>
+      </div>
+
+      <!-- Navigation column -->
+      <div class="footer-col">
+        <h5 class="footer-heading"><i class="fa-solid fa-sitemap"></i> Navegación</h5>
+        <ul class="footer-links">
+          <li><a href="#inicio"><i class="fa-solid fa-house"></i> Inicio</a></li>
+          <li><a href="#caracteristicas"><i class="fa-solid fa-star"></i> Características</a></li>
+          <li><a href="#especificaciones"><i class="fa-solid fa-microchip"></i> Especificaciones</a></li>
+          <li><a href="#como-funciona"><i class="fa-solid fa-gears"></i> Cómo funciona</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact column -->
+      <div class="footer-col">
+        <h5 class="footer-heading"><i class="fa-solid fa-address-book"></i> Contacto</h5>
+        <ul class="footer-contact-list">
+          <li id="footer-email">
+            <a href="mailto:info@aforotech.com.ar" aria-label="Enviar correo a AforoTech">
+              <span class="contact-icon-wrap contact-email">
+                <i class="fa-solid fa-envelope"></i>
+              </span>
+              <span>
+                <strong>Email</strong>
+                info@aforotech.com.ar
+              </span>
+            </a>
+          </li>
+          <li id="footer-whatsapp">
+            <a href="https://wa.me/5492614000000" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+              <span class="contact-icon-wrap contact-wa">
+                <i class="fa-brands fa-whatsapp"></i>
+              </span>
+              <span>
+                <strong>WhatsApp</strong>
+                +54 9 261 400-0000
+              </span>
+            </a>
+          </li>
+          <li id="footer-instagram">
+            <a href="https://instagram.com/aforotech" target="_blank" rel="noopener" aria-label="Seguir en Instagram">
+              <span class="contact-icon-wrap contact-ig">
+                <i class="fa-brands fa-instagram"></i>
+              </span>
+              <span>
+                <strong>Instagram</strong>
+                @aforotech
+              </span>
+            </a>
+          </li>
+          <li id="footer-facebook">
+            <a href="https://facebook.com/aforotech" target="_blank" rel="noopener" aria-label="Seguir en Facebook">
+              <span class="contact-icon-wrap contact-fb">
+                <i class="fa-brands fa-facebook-f"></i>
+              </span>
+              <span>
+                <strong>Facebook</strong>
+                AforoTech
+              </span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2025 AforoTech. Todos los derechos reservados.</p>
+        <div class="footer-socials">
+          <a href="https://wa.me/5492614000000" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-icon social-wa"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://instagram.com/aforotech" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon social-ig"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://facebook.com/aforotech" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon social-fb"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="mailto:info@aforotech.com.ar" aria-label="Email" class="social-icon social-em"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       WHATSAPP FLOATING BUTTON
+  ============================================================ -->
+  <a href="https://wa.me/5492614000000"
+     class="whatsapp-float"
+     id="whatsapp-float"
+     target="_blank"
+     rel="noopener"
+     aria-label="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="wa-tooltip">¡Escribinos!</span>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
